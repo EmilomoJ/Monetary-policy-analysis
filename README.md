@@ -102,8 +102,7 @@ Python was used to explore trends and relationships between macroeconomic indica
 
 ---
 
-## Power BI Dashboard
-<img width="1070" height="595" alt="image" src="https://github.com/user-attachments/assets/07ebf980-d4a8-4ae9-bdb7-6254cff47ccf" />
+
  
 
 
